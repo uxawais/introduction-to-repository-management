@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @uxawais
+/src/backend/database.py      @uxawais
+/src/backend/routers/auth.py  @uxawais
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @uxawais
